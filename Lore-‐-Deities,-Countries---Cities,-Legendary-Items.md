@@ -34,13 +34,13 @@
 - Port Stillwater. Costal city to the south. Saved town from Sahuagin. Taken over by Order of Erudition. 
 - Meads Run. Home to Burrow Brew and Kirndock Mead. Ended rivalry by discovering Thri-Kreen colony near Kinrdock farm and stopping Mindwitness leftover from former Illithid colony.
 - Ambersil. Small mining town near old Dwarven mines. Saved town from shadow and undead, kicked out old management, put Cossette in charge. "Old Ambersil" in the hills discovered and now has ability to mold Adamantium.
-- Baker's Ridge. Former elvish ruins, now training ground for Reeves (and secret dungeon for Tri-Archy run by Shadow Pact). Became becon for crossing Shadowfell into Material plane.
+- Baker's Ridge. Former elvish ruins, now training ground for Reeves (and secret dungeon for Tri-Archy run by Shadow Pact). Became becon for crossing Shadowfell into Material plane, but Tal'Tuk opted to return to the Shadowfell.
 - New Corinth. Main port city and "Port to the World" in the south. Home to Order of Erudition. Flint's smuggler roots are here.
 - Ker Forrah. ??
 - Desh Harbor. ?? 
 
 ### Ashtengil
-- **Fellsmouth**. Capital. Home of Arcane Academy. Currently controlled by Cerul, representing the Storm Plane.
+- **Fellsmouth**. Capital. Home of Arcane Academy, Felix and Tavion. Currently controlled by Cerul, representing the Storm Plane.
 
 
 ### Aartok
