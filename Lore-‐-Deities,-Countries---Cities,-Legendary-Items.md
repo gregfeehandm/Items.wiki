@@ -1,3 +1,8 @@
+## Contents
+- [Deities](#Deities)
+- [Countries and cities](#Geography)
+- [Artefacts](#Legendary-Items)
+
 # Deities
 | Name        | Domain                 | Associated Traits / Followers        | Category  |
 |------------|------------------------|--------------------------------------|-----------|
@@ -23,7 +28,7 @@
 
 
 
-# Countries + Cities
+# Geography
 ### Salindash
 - **Lanmoore**. Capital. ??
 - Port Stillwater. Costal city to the south. Saved town from Sahuagin. Taken over by Order of Erudition. 
