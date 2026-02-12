@@ -1,3 +1,4 @@
+# World Maps
 <details>
 <summary>World Map</summary>
 
@@ -10,6 +11,7 @@
 ![Biamer Master (1)](https://github.com/user-attachments/assets/83260102-8aa8-40f9-aeec-80af8baee044)
 </details>
 
+# In-World PC Maps
 <details>
 <summary>Fellsmouth - Thieve's Map</summary>
 
