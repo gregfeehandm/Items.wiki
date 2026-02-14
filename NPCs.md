@@ -1,5 +1,17 @@
 # NPC Directory (By Location)
 
+# Table of Contents
+
+- [Ambersil](#ambersil)
+- [Baker's Ridge](#bakers-ridge)
+- [Fellsmouth](#fellsmouth)
+- [Kryn](#kryn)
+- [Lanmoore](#lanmoore)
+- [Meadsrun](#meadsrun)
+- [New Corinth](#new-corinth)
+- [Port Stillwater](#port-stillwater)
+
+
 ## Ambersil
 
 | Name | Occupation | Organization |
