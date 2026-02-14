@@ -24,12 +24,16 @@
 | Bitsy Callous | Jewler, Bits’ This and That (some magic), Dwarf Female |  |
 | Cosette Walker | Cosette’s Corsets and More, Human Female |  |
 | Rusty Bellows | Blacksmith, Dwarf Male |  |
+| | Dragonborn, Bartender at Brothel |  |
 
 ## Baker's Ridge
 
 | Name | Occupation | Organization |
 |------|------------|--------------|
 | Cur Irongrip | Sgt. in Reeves, Half-Orc Male | Reeves |
+| Dean | Ex-Smuggler, Human Male | Reeves |
+| Irwin | Platoon Leader, Half-Elf Male | Reeves |
+| Tamirian | Platoon Leader, Human Male | Reeves |
 | April Favour | Human female, cook at canteen in Camp | Reeves |
 | Jung Losstongue | Human, male Interrogator, 38 | Shadow Pact |
 | Tamara Maytail | Tiefling Female | Smugglers |
@@ -92,6 +96,7 @@
 | Sue Sum | Apprentice Mage | Order of Erudition |
 | Antoine Threevigor | Guard, former smuggler | Order of Erudition, Smugglers |
 | Tamara Maytail | Tiefling Female | Smugglers |
+|  | Dwarf Male, Owner of Exchange shop | Smugglers |
 
 ## Port Stillwater
 
@@ -104,6 +109,7 @@
 | Sedrik Wyrthers | Receptionist | Alabaster Pearl |
 | Stalworth Steelbarrow | Owner of Steel Pier | Long Death |
 | Narah Hughlit | Head Archivist | Order of Erudition |
+| Tómas | Junior Archivist, emo-ish | Order of Erudition |
 | Finellen Runehammer | Constable | Reeves |
 | Saygin Kraxx | Kobold Bard | Desh Harbor Bard |
 | Atticus Whitful | Dock Master’s Assistant |  |
