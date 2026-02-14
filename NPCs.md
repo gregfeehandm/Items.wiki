@@ -24,7 +24,10 @@
 | Bitsy Callous | Jewler, Bits’ This and That (some magic), Dwarf Female |  |
 | Cosette Walker | Cosette’s Corsets and More, Human Female |  |
 | Rusty Bellows | Blacksmith, Dwarf Male |  |
+| Ludwig* | Blacksmith guild master, Dwarf, male | |
 | Biri | Copper Dragonborn, Bartender at Canary's Cage |  |
+| Bargrum * | Gaeoler, Dwarf male | Rock Splitters |
+| Tobin | Cadet in Reeves, Human male | |
 
 ## Baker's Ridge
 
