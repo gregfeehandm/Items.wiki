@@ -24,7 +24,7 @@
 | Bitsy Callous | Jewler, Bits’ This and That (some magic), Dwarf Female |  |
 | Cosette Walker | Cosette’s Corsets and More, Human Female |  |
 | Rusty Bellows | Blacksmith, Dwarf Male |  |
-| | Dragonborn, Bartender at Brothel |  |
+| Biri | Copper Dragonborn, Bartender at Canary's Cage |  |
 
 ## Baker's Ridge
 
