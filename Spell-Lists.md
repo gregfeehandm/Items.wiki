@@ -38,57 +38,57 @@ Level 6
 
 ## Flint
 Cantrips:
-Eldritch Blast
-Prestidigitation
-Booming Blade
-Sacred Flame
-Guidance
+* Eldritch Blast
+* Prestidigitation
+* Booming Blade
+* Sacred Flame
+* Guidance
 
 Pact Magic (1st Level):
-Hex
-Protection from Evil and Good
+* Hex
+* Protection from Evil and Good
 
 Rituals (Book of Shadows):
-Find Familiar
-Speak with Animals
+* Find Familiar
+* Speak with Animals
 
 ***
 
 ## Felix
 Cantrips
-Double Vision
-Mage Hand
-Mind Sliver
-Minor Illusion
-Prestidigitation
-Shape Water
+* Double Vision
+* Mage Hand
+* Mind Sliver
+* Minor Illusion
+* Prestidigitation
+* Shape Water
 
 1
-Detect Magic
-Shield
-Silent image
+* Detect Magic
+* Shield
+* Silent image
 
 2
-Mirror Image
-Misty Step
+* Mirror Image
+* Misty Step
 
 3
-Counterspell
-Hypnotic Pattern
-Major Imge
+* Counterspell
+* Hypnotic Pattern
+* Major Imge
 
 4
-Dimension Door
-Greater Invisibility
-Phantasmal Killer
-Polymorph
+* Dimension Door
+* Greater Invisibility
+* Phantasmal Killer
+* Polymorph
 
 5
-Teleportation Circle
-Wall of Force
+* Teleportation Circle
+* Wall of Force
 
 6
-Mental Prison
+* Mental Prison
 
 ***
 
